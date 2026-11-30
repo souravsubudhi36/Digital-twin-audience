@@ -1,0 +1,41 @@
+{
+  "estimate": {
+    "calls_to_make": 998,
+    "usd": 3.47,
+    "by_tag": {
+      "L1_P2|haiku": 0.048,
+      "L1_P2_rev|haiku": 0.043,
+      "L1_single|haiku": 0.394,
+      "L1_sampled|haiku": 0.173,
+      "L2|haiku": 0.036,
+      "L1|sonnet": 2.615,
+      "L1|haiku": 0.124,
+      "L1_rev|haiku": 0.041
+    }
+  },
+  "run": {
+    "seconds": 446.7,
+    "jobs": 1000,
+    "jobs_with_problems": 0,
+    "problems_sample": [],
+    "hits": 2,
+    "calls": 998,
+    "errors": 0,
+    "cost": 3.4713723400000034
+  },
+  "missing_filled": {
+    "L1_haiku": 0,
+    "L1_sonnet": 0,
+    "L1_P2_haiku": 0,
+    "L1_P2_rev_haiku": 0,
+    "L1_rev_haiku": 0,
+    "L1_sampled_haiku": 0,
+    "L1_sampled_meanprob_haiku": 0,
+    "L1_single_haiku": 0,
+    "L2_haiku": 0
+  },
+  "sampled": {
+    "items": 800,
+    "share of items with all samples agreeing": 0.719
+  }
+}

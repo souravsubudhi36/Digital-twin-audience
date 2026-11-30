@@ -1,0 +1,508 @@
+{
+  "n_persons": 2058,
+  "n_persons_in_persons_table": 2058,
+  "n_products": 40,
+  "rows_per_person": [
+    40
+  ],
+  "n_rows": 82320,
+  "price_min": 0.0,
+  "price_max": 59.98,
+  "price_median": 5.85,
+  "n_distinct_prices": 349,
+  "share_zero_price": 0.09098639455782313,
+  "zero_price_rows_per_person": {
+    "0": 49,
+    "1": 198,
+    "2": 319,
+    "3": 467,
+    "4": 422,
+    "5": 294,
+    "6": 163,
+    "7": 83,
+    "8": 43,
+    "9": 13,
+    "10": 4,
+    "11": 2,
+    "13": 1
+  },
+  "buy_rate_w3": 0.43052721088435375,
+  "buy_rate_w4": 0.4409863945578231,
+  "buy_rate_by_price_bucket": [
+    {
+      "price_bucket": "(-0.01, 0.0]",
+      "n": 7490,
+      "buy_rate_w3": 0.8031,
+      "buy_rate_w4": 0.8095,
+      "retest_agreement": 0.8841
+    },
+    {
+      "price_bucket": "(0.0, 1.0]",
+      "n": 3866,
+      "buy_rate_w3": 0.7131,
+      "buy_rate_w4": 0.7292,
+      "retest_agreement": 0.8583
+    },
+    {
+      "price_bucket": "(1.0, 2.0]",
+      "n": 7348,
+      "buy_rate_w3": 0.6749,
+      "buy_rate_w4": 0.681,
+      "retest_agreement": 0.8502
+    },
+    {
+      "price_bucket": "(2.0, 5.0]",
+      "n": 17858,
+      "buy_rate_w3": 0.5662,
+      "buy_rate_w4": 0.5798,
+      "retest_agreement": 0.8153
+    },
+    {
+      "price_bucket": "(5.0, 10.0]",
+      "n": 22229,
+      "buy_rate_w3": 0.3237,
+      "buy_rate_w4": 0.336,
+      "retest_agreement": 0.817
+    },
+    {
+      "price_bucket": "(10.0, 20.0]",
+      "n": 14351,
+      "buy_rate_w3": 0.2313,
+      "buy_rate_w4": 0.2424,
+      "retest_agreement": 0.8355
+    },
+    {
+      "price_bucket": "(20.0, 40.0]",
+      "n": 7283,
+      "buy_rate_w3": 0.1232,
+      "buy_rate_w4": 0.1285,
+      "retest_agreement": 0.8845
+    },
+    {
+      "price_bucket": "(40.0, 60.0]",
+      "n": 1895,
+      "buy_rate_w3": 0.0987,
+      "buy_rate_w4": 0.0945,
+      "retest_agreement": 0.9082
+    }
+  ],
+  "buy_rate_by_price_ratio": [
+    {
+      "price_ratio": 0.0,
+      "n": 7490,
+      "buy_rate_w3": 0.8031,
+      "retest_agreement": 0.8841
+    },
+    {
+      "price_ratio": 0.2,
+      "n": 7396,
+      "buy_rate_w3": 0.7035,
+      "retest_agreement": 0.8571
+    },
+    {
+      "price_ratio": 0.4,
+      "n": 7494,
+      "buy_rate_w3": 0.6242,
+      "retest_agreement": 0.8412
+    },
+    {
+      "price_ratio": 0.6,
+      "n": 7587,
+      "buy_rate_w3": 0.5491,
+      "retest_agreement": 0.8238
+    },
+    {
+      "price_ratio": 0.8,
+      "n": 7531,
+      "buy_rate_w3": 0.4788,
+      "retest_agreement": 0.8093
+    },
+    {
+      "price_ratio": 1.0,
+      "n": 7467,
+      "buy_rate_w3": 0.3978,
+      "retest_agreement": 0.8112
+    },
+    {
+      "price_ratio": 1.2,
+      "n": 7527,
+      "buy_rate_w3": 0.3194,
+      "retest_agreement": 0.8156
+    },
+    {
+      "price_ratio": 1.4,
+      "n": 7370,
+      "buy_rate_w3": 0.2722,
+      "retest_agreement": 0.828
+    },
+    {
+      "price_ratio": 1.6,
+      "n": 7370,
+      "buy_rate_w3": 0.2176,
+      "retest_agreement": 0.843
+    },
+    {
+      "price_ratio": 1.8,
+      "n": 7510,
+      "buy_rate_w3": 0.2007,
+      "retest_agreement": 0.8525
+    },
+    {
+      "price_ratio": 2.0,
+      "n": 7578,
+      "buy_rate_w3": 0.1692,
+      "retest_agreement": 0.8625
+    }
+  ],
+  "ref_price_range": [
+    0.88,
+    29.99
+  ],
+  "test_retest_agreement": 0.8389091350826045,
+  "test_retest_agreement_free": 0.8841121495327103,
+  "test_retest_agreement_paid": 0.8343846051049044,
+  "test_retest_balanced_accuracy": 0.8372197779974708,
+  "person_buy_rate_quantiles": {
+    "0.0": 0.0,
+    "0.1": 0.225,
+    "0.25": 0.3,
+    "0.5": 0.425,
+    "0.75": 0.55,
+    "0.9": 0.65,
+    "1.0": 1.0
+  },
+  "person_retest_agreement_quantiles": {
+    "0.0": 0.35,
+    "0.1": 0.7,
+    "0.5": 0.85,
+    "0.9": 0.95,
+    "1.0": 1.0
+  },
+  "per_product": [
+    {
+      "product_id": "P05",
+      "category": "Refrigerated Deli Meats",
+      "ref_price": 29.99,
+      "buy_rate_w3": 0.13,
+      "buy_rate_free": 0.711,
+      "retest_agreement": 0.918
+    },
+    {
+      "product_id": "P31",
+      "category": "Light Beer (Low Calorie/Alcohol)",
+      "ref_price": 20.98,
+      "buy_rate_w3": 0.191,
+      "buy_rate_free": 0.523,
+      "retest_agreement": 0.882
+    },
+    {
+      "product_id": "P18",
+      "category": "Baby Milk and Milk Flavoring",
+      "ref_price": 13.98,
+      "buy_rate_w3": 0.209,
+      "buy_rate_free": 0.638,
+      "retest_agreement": 0.835
+    },
+    {
+      "product_id": "P12",
+      "category": "Beer",
+      "ref_price": 15.73,
+      "buy_rate_w3": 0.277,
+      "buy_rate_free": 0.667,
+      "retest_agreement": 0.873
+    },
+    {
+      "product_id": "P07",
+      "category": "Bottled Water",
+      "ref_price": 19.96,
+      "buy_rate_w3": 0.279,
+      "buy_rate_free": 0.91,
+      "retest_agreement": 0.861
+    },
+    {
+      "product_id": "P27",
+      "category": "Fruit Drinks",
+      "ref_price": 7.27,
+      "buy_rate_w3": 0.301,
+      "buy_rate_free": 0.632,
+      "retest_agreement": 0.843
+    },
+    {
+      "product_id": "P23",
+      "category": "Soft Drinks - Low Calorie",
+      "ref_price": 5.18,
+      "buy_rate_w3": 0.304,
+      "buy_rate_free": 0.661,
+      "retest_agreement": 0.851
+    },
+    {
+      "product_id": "P25",
+      "category": "Candy - Non-Chocolate",
+      "ref_price": 6.48,
+      "buy_rate_w3": 0.315,
+      "buy_rate_free": 0.815,
+      "retest_agreement": 0.85
+    },
+    {
+      "product_id": "P16",
+      "category": "Soft Drinks - Carbonated",
+      "ref_price": 8.26,
+      "buy_rate_w3": 0.321,
+      "buy_rate_free": 0.76,
+      "retest_agreement": 0.867
+    },
+    {
+      "product_id": "P30",
+      "category": "Soup",
+      "ref_price": 9.97,
+      "buy_rate_w3": 0.329,
+      "buy_rate_free": 0.789,
+      "retest_agreement": 0.842
+    },
+    {
+      "product_id": "P35",
+      "category": "Fruit Juice",
+      "ref_price": 9.43,
+      "buy_rate_w3": 0.345,
+      "buy_rate_free": 0.777,
+      "retest_agreement": 0.843
+    },
+    {
+      "product_id": "P08",
+      "category": "Pet Supplies - Dog Food",
+      "ref_price": 29.17,
+      "buy_rate_w3": 0.351,
+      "buy_rate_free": 0.698,
+      "retest_agreement": 0.83
+    },
+    {
+      "product_id": "P19",
+      "category": "Ground and Whole Bean Coffee",
+      "ref_price": 13.24,
+      "buy_rate_w3": 0.351,
+      "buy_rate_free": 0.841,
+      "retest_agreement": 0.85
+    },
+    {
+      "product_id": "P10",
+      "category": "Lunchmeat - Sliced - Refrigerated",
+      "ref_price": 4.33,
+      "buy_rate_w3": 0.372,
+      "buy_rate_free": 0.656,
+      "retest_agreement": 0.826
+    },
+    {
+      "product_id": "P32",
+      "category": "Candy - Chocolate",
+      "ref_price": 6.48,
+      "buy_rate_w3": 0.379,
+      "buy_rate_free": 0.848,
+      "retest_agreement": 0.838
+    },
+    {
+      "product_id": "P06",
+      "category": "Snacks - Potato Chips",
+      "ref_price": 5.44,
+      "buy_rate_w3": 0.382,
+      "buy_rate_free": 0.906,
+      "retest_agreement": 0.853
+    },
+    {
+      "product_id": "P24",
+      "category": "Paper Towels",
+      "ref_price": 22.18,
+      "buy_rate_w3": 0.393,
+      "buy_rate_free": 0.965,
+      "retest_agreement": 0.852
+    },
+    {
+      "product_id": "P28",
+      "category": "Snacks - Tortilla Chips",
+      "ref_price": 5.94,
+      "buy_rate_w3": 0.402,
+      "buy_rate_free": 0.841,
+      "retest_agreement": 0.862
+    },
+    {
+      "product_id": "P20",
+      "category": "Frozen Foods",
+      "ref_price": 12.98,
+      "buy_rate_w3": 0.414,
+      "buy_rate_free": 0.786,
+      "retest_agreement": 0.818
+    },
+    {
+      "product_id": "P26",
+      "category": "Bakery - Fresh Cakes",
+      "ref_price": 2.68,
+      "buy_rate_w3": 0.414,
+      "buy_rate_free": 0.719,
+      "retest_agreement": 0.828
+    },
+    {
+      "product_id": "P15",
+      "category": "Frozen Novelties",
+      "ref_price": 6.17,
+      "buy_rate_w3": 0.416,
+      "buy_rate_free": 0.761,
+      "retest_agreement": 0.786
+    },
+    {
+      "product_id": "P29",
+      "category": "Refrigerated Bacon",
+      "ref_price": 4.27,
+      "buy_rate_w3": 0.433,
+      "buy_rate_free": 0.775,
+      "retest_agreement": 0.818
+    },
+    {
+      "product_id": "P33",
+      "category": "Batteries",
+      "ref_price": 15.97,
+      "buy_rate_w3": 0.442,
+      "buy_rate_free": 0.964,
+      "retest_agreement": 0.841
+    },
+    {
+      "product_id": "P03",
+      "category": "Cat Food - Wet Type",
+      "ref_price": 0.88,
+      "buy_rate_w3": 0.446,
+      "buy_rate_free": 0.637,
+      "retest_agreement": 0.807
+    },
+    {
+      "product_id": "P13",
+      "category": "Cereal - Ready to Eat",
+      "ref_price": 4.93,
+      "buy_rate_w3": 0.457,
+      "buy_rate_free": 0.821,
+      "retest_agreement": 0.834
+    },
+    {
+      "product_id": "P21",
+      "category": "Yogurt - Refrigerated",
+      "ref_price": 5.58,
+      "buy_rate_w3": 0.469,
+      "buy_rate_free": 0.862,
+      "retest_agreement": 0.828
+    },
+    {
+      "product_id": "P38",
+      "category": "Frankfurters - Refrigerated",
+      "ref_price": 3.94,
+      "buy_rate_w3": 0.474,
+      "buy_rate_free": 0.759,
+      "retest_agreement": 0.834
+    },
+    {
+      "product_id": "P02",
+      "category": "Pain Remedies - Headache",
+      "ref_price": 10.97,
+      "buy_rate_w3": 0.477,
+      "buy_rate_free": 0.933,
+      "retest_agreement": 0.824
+    },
+    {
+      "product_id": "P39",
+      "category": "Ice Cream",
+      "ref_price": 4.18,
+      "buy_rate_w3": 0.489,
+      "buy_rate_free": 0.792,
+      "retest_agreement": 0.811
+    },
+    {
+      "product_id": "P37",
+      "category": "Cookies",
+      "ref_price": 2.68,
+      "buy_rate_w3": 0.495,
+      "buy_rate_free": 0.745,
+      "retest_agreement": 0.828
+    },
+    {
+      "product_id": "P11",
+      "category": "Refrigerated Entrees",
+      "ref_price": 5.98,
+      "buy_rate_w3": 0.505,
+      "buy_rate_free": 0.853,
+      "retest_agreement": 0.787
+    },
+    {
+      "product_id": "P22",
+      "category": "Dairy - Milk - Refrigerated",
+      "ref_price": 3.92,
+      "buy_rate_w3": 0.509,
+      "buy_rate_free": 0.82,
+      "retest_agreement": 0.862
+    },
+    {
+      "product_id": "P01",
+      "category": "Dairy Products",
+      "ref_price": 5.28,
+      "buy_rate_w3": 0.524,
+      "buy_rate_free": 0.912,
+      "retest_agreement": 0.848
+    },
+    {
+      "product_id": "P36",
+      "category": "Cold Remedies - Adult",
+      "ref_price": 4.68,
+      "buy_rate_w3": 0.545,
+      "buy_rate_free": 0.853,
+      "retest_agreement": 0.813
+    },
+    {
+      "product_id": "P09",
+      "category": "Fresh Fruit",
+      "ref_price": 4.74,
+      "buy_rate_w3": 0.551,
+      "buy_rate_free": 0.926,
+      "retest_agreement": 0.848
+    },
+    {
+      "product_id": "P04",
+      "category": "Frozen Italian Entrees",
+      "ref_price": 2.26,
+      "buy_rate_w3": 0.562,
+      "buy_rate_free": 0.856,
+      "retest_agreement": 0.79
+    },
+    {
+      "product_id": "P40",
+      "category": "Detergents - Heavy Duty - Liquid",
+      "ref_price": 9.97,
+      "buy_rate_w3": 0.634,
+      "buy_rate_free": 0.913,
+      "retest_agreement": 0.821
+    },
+    {
+      "product_id": "P17",
+      "category": "Toilet Tissue",
+      "ref_price": 6.68,
+      "buy_rate_w3": 0.712,
+      "buy_rate_free": 0.96,
+      "retest_agreement": 0.834
+    },
+    {
+      "product_id": "P34",
+      "category": "Fresh Eggs",
+      "ref_price": 3.18,
+      "buy_rate_w3": 0.799,
+      "buy_rate_free": 0.906,
+      "retest_agreement": 0.88
+    },
+    {
+      "product_id": "P14",
+      "category": "Cleaning Supplies",
+      "ref_price": 1.54,
+      "buy_rate_w3": 0.821,
+      "buy_rate_free": 0.93,
+      "retest_agreement": 0.844
+    }
+  ],
+  "n_person_items_rows": 1166236,
+  "n_persona_item_columns": 634,
+  "n_trait_scores": 78,
+  "n_hb_rows": 115260,
+  "build_seconds": 2.4
+}

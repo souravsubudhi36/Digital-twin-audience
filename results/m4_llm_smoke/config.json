@@ -1,0 +1,99 @@
+{
+  "experiment": "m4_llm",
+  "data_config": "configs/data.yaml",
+  "stat_predictions": "results/m3_stat/predictions.parquet",
+  "seed": 20251127,
+  "n_boot": 1000,
+  "sample_per_fold": 60,
+  "max_usd_without_asking": 20,
+  "max_concurrency": 8,
+  "cache_dir": "data/cache/llm",
+  "models": {
+    "haiku": "claude-haiku-5-5",
+    "sonnet": "claude-sonnet-5-5"
+  },
+  "effort": "low",
+  "max_tokens": {
+    "batch": 16000,
+    "single": 2000
+  },
+  "prices": {
+    "claude-haiku-5-5": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_write": 0.125,
+      "cache_read": 0.01
+    },
+    "claude-sonnet-5-5": {
+      "input": 2.0,
+      "output": 10.0,
+      "cache_write": 2.5,
+      "cache_read": 0.1
+    }
+  },
+  "variants": {
+    "L1": {
+      "persona": "full",
+      "phrasing": "P1",
+      "order": "survey",
+      "mode": "batch",
+      "samples": 1
+    },
+    "L1_rev": {
+      "persona": "full",
+      "phrasing": "P1",
+      "order": "reversed",
+      "mode": "batch",
+      "samples": 1
+    },
+    "L1_P2": {
+      "persona": "full",
+      "phrasing": "P2",
+      "order": "survey",
+      "mode": "batch",
+      "samples": 1
+    },
+    "L1_P2_rev": {
+      "persona": "full",
+      "phrasing": "P2",
+      "order": "reversed",
+      "mode": "batch",
+      "samples": 1
+    },
+    "L1_single": {
+      "persona": "full",
+      "phrasing": "P1",
+      "order": "survey",
+      "mode": "single",
+      "samples": 1
+    },
+    "L1_sampled": {
+      "persona": "full",
+      "phrasing": "P1",
+      "order": "survey",
+      "mode": "batch",
+      "samples": 5
+    },
+    "L2": {
+      "persona": "demographics",
+      "phrasing": "P1",
+      "order": "survey",
+      "mode": "batch",
+      "samples": 1
+    }
+  },
+  "smoke": {
+    "haiku": [
+      "L1",
+      "L1_rev",
+      "L1_P2",
+      "L1_P2_rev",
+      "L1_single",
+      "L1_sampled",
+      "L2"
+    ],
+    "sonnet": [
+      "L1"
+    ]
+  }
+}

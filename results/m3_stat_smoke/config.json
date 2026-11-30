@@ -1,0 +1,36 @@
+{
+  "experiment": "m3_stat",
+  "data_config": "configs/data.yaml",
+  "seed": 20251127,
+  "n_person_folds": 5,
+  "warm_ks": [
+    5,
+    10,
+    20
+  ],
+  "n_boot": 1000,
+  "regimes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "s3": {
+    "draws": 50,
+    "tune": 50,
+    "chains": 2,
+    "method": "nuts",
+    "n_particles": 4,
+    "cache_dir": "data/cache/s3_smoke"
+  },
+  "plot_products": [
+    "P05",
+    "P31",
+    "P03",
+    "P02",
+    "P34",
+    "P14"
+  ],
+  "example_persons_fold": 0,
+  "smoke": true,
+  "n_boot_used": 100
+}

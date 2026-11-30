@@ -1,0 +1,41 @@
+[project]
+name = "hybrid-twin"
+version = "0.1.0"
+description = "Hybrid LLM + statistical digital twins on Twin-2K-500"
+authors = [
+    { name = "souravsubudhi", email = "sourav.k@sparrowrms.in" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.14.0",
+    "arviz>=0.23.4",
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.5.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "nutpie>=0.16.8",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "pymc>=5.28.5",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.3.0",
+    "tabulate>=0.10.0",
+    "tqdm>=4.70.1",
+]
+
+[tool.uv.build-backend]
+module-name = "twin"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

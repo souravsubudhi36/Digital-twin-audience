@@ -1,0 +1,1 @@
+Planned run: 300 persons, model haiku, variants ['L1_single', 'L2_single']: {'calls_to_make': 9453, 'usd': 6.44, 'by_tag': {'L1_single|haiku': 5.913, 'L2_single|haiku': 0.527}}

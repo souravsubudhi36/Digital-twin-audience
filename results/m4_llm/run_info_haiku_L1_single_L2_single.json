@@ -1,0 +1,20 @@
+{
+  "estimate": {
+    "calls_to_make": 9453,
+    "usd": 6.44,
+    "by_tag": {
+      "L1_single|haiku": 5.913,
+      "L2_single|haiku": 0.527
+    }
+  },
+  "run": {
+    "seconds": 749.1,
+    "jobs": 24000,
+    "jobs_with_problems": 0,
+    "problems_sample": [],
+    "hits": 14547,
+    "calls": 9453,
+    "errors": 0,
+    "cost": 6.8128639999999505
+  }
+}

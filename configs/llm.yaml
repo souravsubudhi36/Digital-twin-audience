@@ -1,0 +1,34 @@
+# Milestone 4: LLM twins
+experiment: m4_llm
+data_config: configs/data.yaml
+stat_predictions: results/m3_stat/predictions.parquet   # M3 statistical twins, for same-person comparison
+seed: 20251127
+n_boot: 1000
+sample_per_fold: 60          # 5 folds x 60 = 300 persons (includes the 20 smoke persons)
+max_usd_without_asking: 20   # plan rule: ask before spending more than $20 in one run
+max_concurrency: 24
+cache_dir: data/cache/llm
+models:
+  haiku: claude-haiku-5-5    # bulk model
+  sonnet: claude-sonnet-5-5  # stronger comparison model
+effort: low                  # thinking effort; sampling parameters (temperature) are not settable on these models
+max_tokens: {batch: 16000, single: 2000}
+# $ per 1M tokens (Claude API list prices, prompts <= 100K tokens). Cache write = 5-minute TTL.
+prices:
+  claude-haiku-5-5: {input: 0.10, output: 0.50, cache_write: 0.125, cache_read: 0.01}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_write: 2.50, cache_read: 0.10}
+# variant: persona (full | demographics), phrasing (P1 | P2), order (survey | reversed), mode (batch | single), samples
+variants:
+  L1:          {persona: full, phrasing: P1, order: survey, mode: batch, samples: 1}
+  L1_rev:      {persona: full, phrasing: P1, order: reversed, mode: batch, samples: 1}
+  L1_P2:       {persona: full, phrasing: P2, order: survey, mode: batch, samples: 1}
+  L1_P2_rev:   {persona: full, phrasing: P2, order: reversed, mode: batch, samples: 1}
+  L1_single:   {persona: full, phrasing: P1, order: survey, mode: single, samples: 1}
+  L1_sampled:  {persona: full, phrasing: P1, order: survey, mode: batch, samples: 5}   # sample 0 = L1
+  L2:          {persona: demographics, phrasing: P1, order: survey, mode: batch, samples: 1}
+  # one-product-per-call versions (chosen for the 300-person run after the smoke test)
+  L2_single:          {persona: demographics, phrasing: P1, order: survey, mode: single, samples: 1}
+  L1_single_sampled:  {persona: full, phrasing: P1, order: survey, mode: single, samples: 5}   # sample 0 = L1_single
+smoke:
+  haiku: [L1, L1_rev, L1_P2, L1_P2_rev, L1_single, L1_sampled, L2]
+  sonnet: [L1]

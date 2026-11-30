@@ -1,0 +1,29 @@
+{
+  "experiment": "m5_hybrid",
+  "data_config": "configs/data.yaml",
+  "llm_config": "configs/llm.yaml",
+  "stat_config": "configs/stat.yaml",
+  "stat_predictions": "results/m3_stat/predictions.parquet",
+  "llm_predictions": "results/m4_llm/predictions.parquet",
+  "llm_answers": "results/m4_llm/llm_answers_all.parquet",
+  "llm_variant": "L1_single",
+  "llm_model": "haiku",
+  "seed": 20251127,
+  "n_person_folds": 5,
+  "warm_ks": [
+    5,
+    10,
+    20
+  ],
+  "n_boot": 1000,
+  "h1": {
+    "s3": false
+  },
+  "h2": {
+    "n_components": 8
+  },
+  "h6": {
+    "n_persons": 8,
+    "per_person": 3
+  }
+}

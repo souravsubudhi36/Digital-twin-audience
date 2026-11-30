@@ -1,0 +1,33 @@
+regime,model,mean pred / obs,free items pred / obs,demand-curve MAE,curves rising,person-rate SD pred / obs,person-rate corr
+A · new person,B0 coin flip,0.500 / 0.435,0.50 / 0.80,0.242,0,0.000 / 0.168,
+A · new person,B1 population buy rate,0.431 / 0.435,0.43 / 0.80,0.234,0,0.003 / 0.168,-0.08
+A · new person,B2 average shopper,0.432 / 0.435,0.80 / 0.80,0.056,1,0.035 / 0.168,0.34
+A · new person,H5 calibrated blend (S2 + L1),0.436 / 0.435,0.82 / 0.80,0.036,1,0.094 / 0.168,0.58
+A · new person,H3 stacking (S2 + L1),0.435 / 0.435,0.79 / 0.80,0.038,1,0.088 / 0.168,0.57
+A · new person,H4 S3 with LLM prior,0.443 / 0.435,0.80 / 0.80,0.045,1,0.100 / 0.168,0.54
+A · new person,H2 S2 + product embeddings/attributes,0.433 / 0.435,0.80 / 0.80,0.041,0,0.098 / 0.168,0.59
+A · new person,H1 S2 + LLM traits,0.433 / 0.435,0.80 / 0.80,0.038,1,0.098 / 0.168,0.58
+A · new person,B2s average shopper (product slopes),0.432 / 0.435,0.80 / 0.80,0.043,1,0.035 / 0.168,0.33
+A · new person,S1 look-alikes (kNN),0.435 / 0.435,0.80 / 0.80,0.04,0,0.066 / 0.168,0.55
+A · new person,S2 gradient boosting,0.433 / 0.435,0.80 / 0.80,0.037,1,0.097 / 0.168,0.58
+A · new person,S3 hierarchical Bayes,0.437 / 0.435,0.80 / 0.80,0.044,1,0.098 / 0.168,0.55
+A · new person,"L1 LLM twin (Haiku 5.5, full persona)",0.383 / 0.435,0.87 / 0.80,0.106,3,0.047 / 0.168,0.4
+A · new person,"L2 LLM twin, demographics only",0.428 / 0.435,0.85 / 0.80,0.103,3,0.052 / 0.168,0.38
+A · new person,Released GPT-4.1-mini twin (main release),0.431 / 0.435,0.45 / 0.80,0.167,30,0.032 / 0.168,0.16
+A · new person,Released GPT-4.1 twin (JSON persona),0.432 / 0.435,0.65 / 0.80,0.108,4,0.055 / 0.168,0.19
+C · new person + new product,B0 coin flip,0.500 / 0.442,0.50 / 0.80,0.239,0,0.000 / 0.218,
+C · new person + new product,B1 population buy rate,0.431 / 0.442,0.43 / 0.80,0.238,0,0.014 / 0.218,-0.2
+C · new person + new product,B2 average shopper,0.439 / 0.442,0.81 / 0.80,0.138,0,0.076 / 0.218,0.34
+C · new person + new product,H5 calibrated blend (S2 + L1),0.444 / 0.442,0.86 / 0.80,0.126,8,0.104 / 0.218,0.52
+C · new person + new product,H3 stacking (S2 + L1),0.451 / 0.442,0.84 / 0.80,0.135,7,0.113 / 0.218,0.5
+C · new person + new product,H4 S3 with LLM prior,0.453 / 0.442,0.80 / 0.80,0.14,1,0.116 / 0.218,0.52
+C · new person + new product,H2 S2 + product embeddings/attributes,0.442 / 0.442,0.80 / 0.80,0.129,9,0.125 / 0.218,0.55
+C · new person + new product,H1 S2 + LLM traits,0.443 / 0.442,0.83 / 0.80,0.149,12,0.135 / 0.218,0.51
+C · new person + new product,B2s average shopper (product slopes),0.439 / 0.442,0.81 / 0.80,0.138,0,0.076 / 0.218,0.34
+C · new person + new product,S1 look-alikes (kNN),0.442 / 0.442,0.81 / 0.80,0.138,1,0.098 / 0.218,0.5
+C · new person + new product,S2 gradient boosting,0.442 / 0.442,0.83 / 0.80,0.146,11,0.132 / 0.218,0.52
+C · new person + new product,S3 hierarchical Bayes,0.449 / 0.442,0.80 / 0.80,0.14,0,0.115 / 0.218,0.52
+C · new person + new product,"L1 LLM twin (Haiku 5.5, full persona)",0.390 / 0.442,0.87 / 0.80,0.147,7,0.104 / 0.218,0.38
+C · new person + new product,"L2 LLM twin, demographics only",0.433 / 0.442,0.86 / 0.80,0.136,11,0.103 / 0.218,0.4
+C · new person + new product,Released GPT-4.1-mini twin (main release),0.432 / 0.442,0.44 / 0.80,0.176,29,0.061 / 0.218,0.25
+C · new person + new product,Released GPT-4.1 twin (JSON persona),0.431 / 0.442,0.65 / 0.80,0.141,14,0.086 / 0.218,0.29

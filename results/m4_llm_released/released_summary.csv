@@ -1,0 +1,14 @@
+spec,persons answered,rows,missing share,raw acc vs wave 1-3,raw acc vs wave 4,LLM buy rate,human buy rate,P(buy|LLM yes),P(buy|LLM no)
+Text Persona (main release) - GPT4.1-mini,2058,82320,0.0,0.6712,0.6687,0.301,0.431,0.669,0.328
+Demographics Only - GPT4.1-mini,2058,82320,0.0,0.5846,0.5884,0.706,0.431,0.511,0.237
+JSON Persona (Predicted Output) - GPT4.1,2031,81240,0.013,0.6999,0.6991,0.486,0.43,0.634,0.238
+JSON Persona (Predicted Output) - GPT4.1-mini,1896,72189,0.123,0.618,0.6211,0.685,0.433,0.537,0.206
+JSON Persona - GPT4.1,2058,82320,0.0,0.7194,0.7166,0.414,0.431,0.681,0.253
+JSON Persona - GPT4.1-mini,998,39900,0.515,0.6623,0.6645,0.582,0.433,0.582,0.225
+LLM Finetuning (500 training samples) - GPT4.1-mini,1558,62320,0.243,0.5148,0.5175,0.595,0.432,0.455,0.397
+Persona Summary - GPT4.1-mini,2058,82320,0.0,0.6243,0.6273,0.618,0.431,0.544,0.246
+Persona Summary - JSON Persona - GPT4.1-mini,2058,82320,0.0,0.5349,0.5416,0.742,0.431,0.477,0.298
+Text Persona (Default Temperature) - GPT4.1-mini,2058,82320,0.0,0.6657,0.6626,0.3,0.431,0.66,0.332
+Text Persona (Reasoning) - GPT4.1-mini,2058,82320,0.0,0.6477,0.6498,0.569,0.431,0.569,0.248
+Text Persona (Repeating Questions) - GPT4.1-mini,2058,82320,0.0,0.6726,0.6716,0.355,0.431,0.645,0.312
+Text Persona - Gemini-Flash2.5,2058,82320,0.0,0.6684,0.6694,0.603,0.431,0.582,0.201

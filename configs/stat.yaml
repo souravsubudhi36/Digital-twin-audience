@@ -1,0 +1,17 @@
+# Milestone 3: statistical twins S1-S3 in regimes A, B, C
+experiment: m3_stat
+data_config: configs/data.yaml
+seed: 20251127
+n_person_folds: 5
+warm_ks: [5, 10, 20]
+n_boot: 1000
+regimes: [A, B, C]
+s3:
+  draws: 500        # per chain
+  tune: 500
+  chains: 4
+  method: nuts      # nutpie NUTS; "advi" is the documented fallback
+  n_particles: 4    # person particles per posterior draw (2000 draws x 4 = 8000)
+  cache_dir: data/cache/s3
+plot_products: [P05, P31, P03, P02, P34, P14]
+example_persons_fold: 0

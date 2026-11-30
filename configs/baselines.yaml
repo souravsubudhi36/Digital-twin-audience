@@ -1,0 +1,10 @@
+# Milestone 2: baselines in regimes A, B, C
+experiment: m2_baselines
+data_config: configs/data.yaml
+seed: 20251127
+n_person_folds: 5
+warm_ks: [5, 10, 20]
+n_boot: 1000
+regimes: [A, B, C]
+# Products shown in the demand-curve figure (picked to span low/high buy rates and categories)
+plot_products: [P05, P31, P03, P02, P34, P14]

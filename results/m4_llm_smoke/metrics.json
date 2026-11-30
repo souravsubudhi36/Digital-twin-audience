@@ -1,0 +1,4608 @@
+{
+  "metrics": {
+    "A": {
+      "L1_haiku": {
+        "accuracy": {
+          "value": 0.599375,
+          "ci_low": 0.5525,
+          "ci_high": 0.670625
+        },
+        "balanced_accuracy": {
+          "value": 0.599375,
+          "ci_low": 0.5628497971279072,
+          "ci_high": 0.6470254344247036
+        },
+        "log_loss": {
+          "value": 0.7140679118935185,
+          "ci_low": 0.6376200778723954,
+          "ci_high": 0.7666367513799858
+        },
+        "brier": {
+          "value": 0.251391375,
+          "ci_low": 0.21951696875000004,
+          "ci_high": 0.273587484375
+        },
+        "auc": {
+          "value": 0.67201875,
+          "ci_low": 0.6212750590094823,
+          "ci_high": 0.7265357951636641
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.7978369384359402,
+          "ci_low": 0.7210551830973477,
+          "ci_high": 0.8927515403020999
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.14278749999999985,
+        "mean_pred": 0.36496249999999997,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.2654875,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.30149104799328114,
+          "n_products_curve_rises": 27,
+          "n_products_free_below_next_bin": 14,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.47987804878048784,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.3518384401114206
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.04290674365779571,
+          "pred_hard_sd": 0.09053931975143524,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.31854999999999994,
+          "pred_p90": 0.4173750000000001,
+          "person_rate_corr": -0.1936015141679322
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3806,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.1937
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3288,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1967
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.3976,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.0919
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3565,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.1624
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3725,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.2264
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3657,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.1221
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3631,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.1433
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3844,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.2169
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3622,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.1934
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.3759,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1341
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3479,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.2283
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3671,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.15
+          }
+        ]
+      },
+      "L1_sonnet": {
+        "accuracy": {
+          "value": 0.67125,
+          "ci_low": 0.626859375,
+          "ci_high": 0.7169375
+        },
+        "balanced_accuracy": {
+          "value": 0.67125,
+          "ci_low": 0.6310076671693244,
+          "ci_high": 0.7139054602167203
+        },
+        "log_loss": {
+          "value": 0.646100818155478,
+          "ci_low": 0.5683978498133401,
+          "ci_high": 0.7140631058087112
+        },
+        "brier": {
+          "value": 0.22125075000000002,
+          "ci_low": 0.192122790625,
+          "ci_high": 0.24826444375
+        },
+        "auc": {
+          "value": 0.7306875,
+          "ci_low": 0.6829628020090942,
+          "ci_high": 0.7924735842043586
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.8935108153078204,
+          "ci_low": 0.8073390843218606,
+          "ci_high": 0.977426423925115
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.10857500000000016,
+        "mean_pred": 0.39677499999999993,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.234575,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.5246008149416832,
+          "n_products_curve_rises": 21,
+          "n_products_free_below_next_bin": 2,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.7590243902439024,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.3554038997214485
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.0540170477476178,
+          "pred_hard_sd": 0.08405825047955859,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.32645,
+          "pred_p90": 0.45777499999999993,
+          "person_rate_corr": -0.10077544977956422
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4048,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.2447
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3826,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.2587
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4076,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.264
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3967,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.2363
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4183,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.3025
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3807,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.2349
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.381,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.2437
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4623,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.3041
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4066,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.264
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4282,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.2874
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3992,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.2699
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3744,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.2181
+          }
+        ]
+      },
+      "L1_P2_haiku": {
+        "accuracy": {
+          "value": 0.58875,
+          "ci_low": 0.553078125,
+          "ci_high": 0.643171875
+        },
+        "balanced_accuracy": {
+          "value": 0.58875,
+          "ci_low": 0.5512267094382015,
+          "ci_high": 0.6384797686902196
+        },
+        "log_loss": {
+          "value": 0.6920649746491443,
+          "ci_low": 0.6370488473841133,
+          "ci_high": 0.7410154982286679
+        },
+        "brier": {
+          "value": 0.245564125,
+          "ci_low": 0.22118643124999998,
+          "ci_high": 0.2649038187500001
+        },
+        "auc": {
+          "value": 0.642134375,
+          "ci_low": 0.6004663021997076,
+          "ci_high": 0.6939891465100922
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.78369384359401,
+          "ci_low": 0.7149482797532474,
+          "ci_high": 0.8800548760015608
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.09918750000000019,
+        "mean_pred": 0.4489375,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.25743750000000004,
+          "slope_sign_agreement": 0.8,
+          "slope_correlation": -0.08571283014736157,
+          "n_products_curve_rises": 33,
+          "n_products_free_below_next_bin": 16,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.5280487804878048,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.43990250696378835
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.06837834351490323,
+          "pred_hard_sd": 0.15459518444192102,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.36757500000000004,
+          "pred_p90": 0.5253750000000001,
+          "person_rate_corr": -0.06703098337803401
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4679,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.0974
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3948,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1852
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.5022,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.1112
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.4258,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.1105
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4679,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.1762
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.4521,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.121
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.439,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.1219
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.5156,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.141
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4466,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.1776
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.469,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1218
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4288,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.1604
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.4468,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.133
+          }
+        ]
+      },
+      "L1_P2_rev_haiku": {
+        "accuracy": {
+          "value": 0.5725,
+          "ci_low": 0.5287343750000001,
+          "ci_high": 0.6208750000000001
+        },
+        "balanced_accuracy": {
+          "value": 0.5725,
+          "ci_low": 0.5345534547512769,
+          "ci_high": 0.6197527062987557
+        },
+        "log_loss": {
+          "value": 0.7270110441008846,
+          "ci_low": 0.6715942743113402,
+          "ci_high": 0.7734748215322732
+        },
+        "brier": {
+          "value": 0.25972725,
+          "ci_low": 0.23644657187499998,
+          "ci_high": 0.279190428125
+        },
+        "auc": {
+          "value": 0.610915625,
+          "ci_low": 0.5660312501036624,
+          "ci_high": 0.6655954375764193
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.762063227953411,
+          "ci_low": 0.6865806959202916,
+          "ci_high": 0.8698611758310034
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.12612500000000032,
+        "mean_pred": 0.431,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.26557499999999995,
+          "slope_sign_agreement": 0.8,
+          "slope_correlation": 0.0998871536980928,
+          "n_products_curve_rises": 36,
+          "n_products_free_below_next_bin": 22,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.4268292682926829,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.4314763231197772
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.08023440166491129,
+          "pred_hard_sd": 0.17287716204835948,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.34299999999999997,
+          "pred_p90": 0.54975,
+          "person_rate_corr": -0.09549889416236564
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4838,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.1364
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3672,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1298
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4633,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.0971
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.4161,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.145
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4539,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.1603
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.425,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.0817
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.4416,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.1063
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.5162,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.1571
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3815,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.1586
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4743,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1338
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.445,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.1638
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3944,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.093
+          }
+        ]
+      },
+      "L1_rev_haiku": {
+        "accuracy": {
+          "value": 0.575625,
+          "ci_low": 0.53621875,
+          "ci_high": 0.6326875
+        },
+        "balanced_accuracy": {
+          "value": 0.5756249999999999,
+          "ci_low": 0.5419650063442125,
+          "ci_high": 0.6104641275560404
+        },
+        "log_loss": {
+          "value": 0.7389422303564313,
+          "ci_low": 0.6687516565044054,
+          "ci_high": 0.7898689297352115
+        },
+        "brier": {
+          "value": 0.263223375,
+          "ci_low": 0.23326270312500003,
+          "ci_high": 0.28397285625
+        },
+        "auc": {
+          "value": 0.65485625,
+          "ci_low": 0.6077398125344059,
+          "ci_high": 0.7068734208488588
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.7662229617304493,
+          "ci_low": 0.6880319071843704,
+          "ci_high": 0.8654570770420159
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.16836250000000003,
+        "mean_pred": 0.34938749999999996,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.2864875,
+          "slope_sign_agreement": 0.775,
+          "slope_correlation": 0.10697552608346719,
+          "n_products_curve_rises": 32,
+          "n_products_free_below_next_bin": 21,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.3567073170731707,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.34855153203342615
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.048623383141837166,
+          "pred_hard_sd": 0.10384071810634837,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.29682499999999995,
+          "pred_p90": 0.4,
+          "person_rate_corr": 0.12425581875466327
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3772,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.1218
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3054,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1483
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.3802,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.0952
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3404,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.1391
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3585,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.1697
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3493,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.0844
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3505,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.0988
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4152,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.1625
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3253,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.1772
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.3725,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1259
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3302,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.1428
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3446,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.1137
+          }
+        ]
+      },
+      "L1_sampled_haiku": {
+        "accuracy": {
+          "value": 0.610625,
+          "ci_low": 0.563609375,
+          "ci_high": 0.675046875
+        },
+        "balanced_accuracy": {
+          "value": 0.610625,
+          "ci_low": 0.5645730736615112,
+          "ci_high": 0.6630522692577893
+        },
+        "log_loss": {
+          "value": 3.7542628922267407,
+          "ci_low": 2.8888950370087128,
+          "ci_high": 4.3377474851583555
+        },
+        "brier": {
+          "value": 0.3346875,
+          "ci_low": 0.271392578125,
+          "ci_high": 0.37742773437500005
+        },
+        "auc": {
+          "value": 0.637546875,
+          "ci_low": 0.5928939240554314,
+          "ci_high": 0.7007002712964111
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.8128119800332778,
+          "ci_low": 0.7483990026168962,
+          "ci_high": 0.8930519501278772
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.300625,
+        "mean_pred": 0.379375,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.28875,
+          "slope_sign_agreement": 0.8,
+          "slope_correlation": 0.17783883675448647,
+          "n_products_curve_rises": 29,
+          "n_products_free_below_next_bin": 17,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.5121951219512195,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.36420612813370473
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.09915556291955957,
+          "pred_hard_sd": 0.10431480694210396,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.26437499999999997,
+          "pred_p90": 0.48000000000000004,
+          "person_rate_corr": -0.10930802008049763
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3969,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.256
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3016,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.3663
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4656,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.2548
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3354,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.2938
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4031,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.3798
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3945,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.2526
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3703,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.2618
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4344,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.4015
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3792,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.3693
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4156,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.2817
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3438,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.3692
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.375,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.2793
+          }
+        ]
+      },
+      "L1_sampled_meanprob_haiku": {
+        "accuracy": {
+          "value": 0.586875,
+          "ci_low": 0.5375,
+          "ci_high": 0.65565625
+        },
+        "balanced_accuracy": {
+          "value": 0.586875,
+          "ci_low": 0.5459337569346137,
+          "ci_high": 0.6388286131969604
+        },
+        "log_loss": {
+          "value": 0.7096549899907919,
+          "ci_low": 0.6368679313219519,
+          "ci_high": 0.7665211688499511
+        },
+        "brier": {
+          "value": 0.251361109375,
+          "ci_low": 0.21892545546875003,
+          "ci_high": 0.27487218906250005
+        },
+        "auc": {
+          "value": 0.66133125,
+          "ci_low": 0.6176623610922767,
+          "ci_high": 0.7198992186778896
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.7811980033277871,
+          "ci_low": 0.7031390839694656,
+          "ci_high": 0.8757195121951219
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.13562499999999994,
+        "mean_pred": 0.37256249999999996,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.2672875,
+          "slope_sign_agreement": 0.875,
+          "slope_correlation": 0.13029652453266277,
+          "n_products_curve_rises": 28,
+          "n_products_free_below_next_bin": 15,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.4716463414634146,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.36124651810584957
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.05195322257113909,
+          "pred_hard_sd": 0.10287799365728012,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.30842499999999995,
+          "pred_p90": 0.42087500000000005,
+          "person_rate_corr": -0.16484352654587078
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3826,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.1394
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3339,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1905
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4141,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.0923
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3539,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.1449
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3796,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.197
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3813,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.1126
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3632,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.1296
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3952,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.1635
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3837,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.1829
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.3899,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1251
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3494,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.1953
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3739,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.1329
+          }
+        ]
+      },
+      "L1_single_haiku": {
+        "accuracy": {
+          "value": 0.661875,
+          "ci_low": 0.623078125,
+          "ci_high": 0.7012812500000001
+        },
+        "balanced_accuracy": {
+          "value": 0.661875,
+          "ci_low": 0.6248498449633906,
+          "ci_high": 0.7018850425836631
+        },
+        "log_loss": {
+          "value": 0.7053998820051265,
+          "ci_low": 0.6277388139235297,
+          "ci_high": 0.779417733653373
+        },
+        "brier": {
+          "value": 0.23957962500000002,
+          "ci_low": 0.210296565625,
+          "ci_high": 0.266276403125
+        },
+        "auc": {
+          "value": 0.714746875,
+          "ci_low": 0.6643684762699088,
+          "ci_high": 0.7714928663752618
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.8810316139767055,
+          "ci_low": 0.8121658576051781,
+          "ci_high": 0.9600091457746852
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.1349624999999999,
+        "mean_pred": 0.4025125,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.24378750000000005,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.2238937996625993,
+          "n_products_curve_rises": 14,
+          "n_products_free_below_next_bin": 0,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.8675609756097561,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.3494011142061281
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.04852227343949213,
+          "pred_hard_sd": 0.08295528281772309,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.348825,
+          "pred_p90": 0.46314999999999995,
+          "person_rate_corr": -0.12656928143798685
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4319,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.3723
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3746,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.4133
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4104,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.3287
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3893,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.3281
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4274,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.4431
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.3938,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.347
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3964,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.354
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4621,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.4229
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3948,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.404
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4258,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.4114
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3984,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.3971
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3892,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.332
+          }
+        ]
+      },
+      "L2_haiku": {
+        "accuracy": {
+          "value": 0.565,
+          "ci_low": 0.523109375,
+          "ci_high": 0.6357812500000001
+        },
+        "balanced_accuracy": {
+          "value": 0.565,
+          "ci_low": 0.5355116127604653,
+          "ci_high": 0.6150230327087552
+        },
+        "log_loss": {
+          "value": 0.7390314811219217,
+          "ci_low": 0.6555587891452093,
+          "ci_high": 0.7930874349915895
+        },
+        "brier": {
+          "value": 0.264280875,
+          "ci_low": 0.227685671875,
+          "ci_high": 0.28648583125
+        },
+        "auc": {
+          "value": 0.637375,
+          "ci_low": 0.5887086940986348,
+          "ci_high": 0.7036928162732615
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.7520798668885191,
+          "ci_low": 0.6761310191382367,
+          "ci_high": 0.8464219789933445
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.15741249999999998,
+        "mean_pred": 0.3647125,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.2714875,
+          "slope_sign_agreement": 0.825,
+          "slope_correlation": 0.1345599042024052,
+          "n_products_curve_rises": 33,
+          "n_products_free_below_next_bin": 15,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.44146341463414646,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.35594707520891367
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.06651870903223987,
+          "pred_hard_sd": 0.15271124282190401,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.28830000000000006,
+          "pred_p90": 0.4474250000000001,
+          "person_rate_corr": -0.2425788454545072
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.389,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.1272
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.3169,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.1988
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4042,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.1308
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.3445,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.1676
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.3926,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.1868
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.359,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.1253
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.3626,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.1332
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.3906,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.1182
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.3603,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.2332
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4006,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.1197
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.338,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.1737
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.3556,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.1692
+          }
+        ]
+      },
+      "B2s_product_price_slopes": {
+        "accuracy": {
+          "value": 0.7025,
+          "ci_low": 0.64996875,
+          "ci_high": 0.7488125
+        },
+        "balanced_accuracy": {
+          "value": 0.7024999999999999,
+          "ci_low": 0.6512269260242989,
+          "ci_high": 0.750337693164328
+        },
+        "log_loss": {
+          "value": 0.5954129354430675,
+          "ci_low": 0.5352983055468526,
+          "ci_high": 0.6587992995933177
+        },
+        "brier": {
+          "value": 0.20043968380407504,
+          "ci_low": 0.17762952361319162,
+          "ci_high": 0.2246220608019115
+        },
+        "auc": {
+          "value": 0.7672125,
+          "ci_low": 0.7134898752627364,
+          "ci_high": 0.8211019451350359
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.935108153078203,
+          "ci_low": 0.8646488241058304,
+          "ci_high": 1.005434748437559
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.06311551174891412,
+        "mean_pred": 0.45060221728581645,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.19943714704897553,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.5444421541003263,
+          "n_products_curve_rises": 1,
+          "n_products_free_below_next_bin": 1,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.806581573602149,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.4099471933053997
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.031721314705826585,
+          "pred_hard_sd": 0.05231483637805969,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.4139612771281949,
+          "pred_p90": 0.49031026728827765,
+          "person_rate_corr": 0.023880077022907394
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4528,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.4793
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.4412,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.4854
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4608,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.4475
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.4343,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.4416
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4724,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.5118
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.4465,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.4547
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.4461,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.467
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4564,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.5046
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4578,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.4628
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4642,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.4638
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4468,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.5145
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.4437,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.4487
+          }
+        ]
+      },
+      "S1_knn": {
+        "accuracy": {
+          "value": 0.6975,
+          "ci_low": 0.6461875,
+          "ci_high": 0.7425625
+        },
+        "balanced_accuracy": {
+          "value": 0.6975,
+          "ci_low": 0.6482148808641424,
+          "ci_high": 0.7455858963411217
+        },
+        "log_loss": {
+          "value": 0.5804552397734919,
+          "ci_low": 0.5200644730662636,
+          "ci_high": 0.6421322887804563
+        },
+        "brier": {
+          "value": 0.19615290141889757,
+          "ci_low": 0.1734729902782525,
+          "ci_high": 0.21889611620033242
+        },
+        "auc": {
+          "value": 0.77338125,
+          "ci_low": 0.7204215575082541,
+          "ci_high": 0.8261570952502
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.9284525790349418,
+          "ci_low": 0.8523957409050577,
+          "ci_high": 1.0113289666465568
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.04832283933447002,
+        "mean_pred": 0.46323995710457005,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.1944225645031909,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.5510177352129401,
+          "n_products_curve_rises": 6,
+          "n_products_free_below_next_bin": 0,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.8092926053742574,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.4237186240152743
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.05729184317361725,
+          "pred_hard_sd": 0.07967863082738254,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.4112177270979177,
+          "pred_p90": 0.5517181252589334,
+          "person_rate_corr": 0.0393532485893845
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.5046,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.4175
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.4289,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.499
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4677,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.4361
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.4528,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.438
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4714,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.5201
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.465,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.4206
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.4646,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.4494
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4998,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.4387
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4484,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.4793
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4888,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.4451
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4452,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.5142
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.4562,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.4289
+          }
+        ]
+      },
+      "S2_gbm": {
+        "accuracy": {
+          "value": 0.69,
+          "ci_low": 0.638625,
+          "ci_high": 0.73634375
+        },
+        "balanced_accuracy": {
+          "value": 0.69,
+          "ci_low": 0.6370280644666327,
+          "ci_high": 0.7385302654330972
+        },
+        "log_loss": {
+          "value": 0.5906545353426752,
+          "ci_low": 0.522691639681308,
+          "ci_high": 0.6598422348398643
+        },
+        "brier": {
+          "value": 0.20023852339467854,
+          "ci_low": 0.17469296008325896,
+          "ci_high": 0.22863631445762508
+        },
+        "auc": {
+          "value": 0.766375,
+          "ci_low": 0.7096855887761035,
+          "ci_high": 0.8258301043792113
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.9184692179700499,
+          "ci_low": 0.8407820266299024,
+          "ci_high": 0.9982931811844178
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.05544788948122899,
+        "mean_pred": 0.46678064629639365,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.19090589212933118,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.5089076531970737,
+          "n_products_curve_rises": 13,
+          "n_products_free_below_next_bin": 1,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.8032813447118416,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.4283502044160778
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.09657338657848516,
+          "pred_hard_sd": 0.16091841672756188,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.3669766403600982,
+          "pred_p90": 0.6061533664783298,
+          "person_rate_corr": 0.08234191740757903
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.5461,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.4079
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.4068,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.4904
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4674,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.4371
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.4822,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.4515
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4525,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.5452
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.4659,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.3953
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.4641,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.4388
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.5156,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.5273
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4558,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.4554
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.4872,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.4677
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4248,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.5179
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.4765,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.405
+          }
+        ]
+      },
+      "S3_bayes": {
+        "accuracy": {
+          "value": 0.69375,
+          "ci_low": 0.639875,
+          "ci_high": 0.74128125
+        },
+        "balanced_accuracy": {
+          "value": 0.69375,
+          "ci_low": 0.6396863445605011,
+          "ci_high": 0.740195600810081
+        },
+        "log_loss": {
+          "value": 0.6029138333432703,
+          "ci_low": 0.5395937748773264,
+          "ci_high": 0.6669598303358878
+        },
+        "brier": {
+          "value": 0.20324422815087695,
+          "ci_low": 0.17855248283508426,
+          "ci_high": 0.2304601426482919
+        },
+        "auc": {
+          "value": 0.756225,
+          "ci_low": 0.7024162908932334,
+          "ci_high": 0.8109843824078783
+        },
+        "retest_ceiling": {
+          "value": 0.75125,
+          "ci_low": 0.6825,
+          "ci_high": 0.8100625
+        },
+        "normalized_accuracy": {
+          "value": 0.9234608985024958,
+          "ci_low": 0.8415822860994752,
+          "ci_high": 1.0054274028371304
+        },
+        "n_rows": 800,
+        "n_persons": 20,
+        "ece": 0.04918045852264798,
+        "mean_pred": 0.46981883614963005,
+        "mean_obs": 0.5,
+        "demand": {
+          "demand_mae": 0.19351576421843064,
+          "slope_sign_agreement": 0.9,
+          "slope_correlation": 0.537899945331486,
+          "n_products_curve_rises": 5,
+          "n_products_free_below_next_bin": 0,
+          "free_observed": 0.7439024390243902,
+          "free_predicted": 0.8023834999956265,
+          "paid_observed": 0.47214484679665736,
+          "paid_predicted": 0.4318379135376917
+        },
+        "spread": {
+          "obs_sd": 0.1418857954390376,
+          "pred_sd": 0.08886692374838524,
+          "pred_hard_sd": 0.15544397366050708,
+          "obs_p10": 0.2975,
+          "obs_p90": 0.6775000000000001,
+          "pred_p10": 0.3677586611697323,
+          "pred_p90": 0.5588732123604971,
+          "person_rate_corr": 0.10987677913769853
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.532,
+            "obs_sensitivity": 0.3623,
+            "pred_sensitivity": 0.447
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5281,
+            "pred_rate": 0.4113,
+            "obs_sensitivity": 0.4345,
+            "pred_sensitivity": 0.4748
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.4375,
+            "pred_rate": 0.4857,
+            "obs_sensitivity": 0.4038,
+            "pred_sensitivity": 0.3813
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4708,
+            "pred_rate": 0.479,
+            "obs_sensitivity": 0.4102,
+            "pred_sensitivity": 0.4369
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.525,
+            "pred_rate": 0.4769,
+            "obs_sensitivity": 0.3873,
+            "pred_sensitivity": 0.5269
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.5031,
+            "pred_rate": 0.4576,
+            "obs_sensitivity": 0.4011,
+            "pred_sensitivity": 0.3858
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5396,
+            "pred_rate": 0.464,
+            "obs_sensitivity": 0.3979,
+            "pred_sensitivity": 0.4246
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.55,
+            "pred_rate": 0.5294,
+            "obs_sensitivity": 0.4059,
+            "pred_sensitivity": 0.5089
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.4042,
+            "pred_rate": 0.4617,
+            "obs_sensitivity": 0.3931,
+            "pred_sensitivity": 0.4494
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.4875,
+            "pred_rate": 0.5008,
+            "obs_sensitivity": 0.4481,
+            "pred_sensitivity": 0.4324
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.55,
+            "pred_rate": 0.4401,
+            "obs_sensitivity": 0.4769,
+            "pred_sensitivity": 0.5132
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4806,
+            "pred_rate": 0.4657,
+            "obs_sensitivity": 0.3284,
+            "pred_sensitivity": 0.4045
+          }
+        ]
+      }
+    },
+    "C": {
+      "L1_haiku": {
+        "accuracy": {
+          "value": 0.621875,
+          "ci_low": 0.5592968749999999,
+          "ci_high": 0.703125
+        },
+        "balanced_accuracy": {
+          "value": 0.616400875547217,
+          "ci_low": 0.5655736723707261,
+          "ci_high": 0.6701508099613153
+        },
+        "log_loss": {
+          "value": 0.7170613852667025,
+          "ci_low": 0.6122071588768919,
+          "ci_high": 0.81284828283607
+        },
+        "brier": {
+          "value": 0.25093312500000003,
+          "ci_low": 0.209946140625,
+          "ci_high": 0.283814171875
+        },
+        "auc": {
+          "value": 0.674015009380863,
+          "ci_low": 0.6033024149296246,
+          "ci_high": 0.7542980418125768
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.8577586206896551,
+          "ci_low": 0.727451219512195,
+          "ci_high": 1.0158025568181819
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.1740625,
+        "mean_pred": 0.3596875,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.39193749999999994,
+          "slope_sign_agreement": 0.675,
+          "slope_correlation": 0.49969316303488504,
+          "n_products_curve_rises": 23,
+          "n_products_free_below_next_bin": 11,
+          "free_observed": 0.6875,
+          "free_predicted": 0.48125,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.34618055555555555
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.0671994710877525,
+          "pred_hard_sd": 0.143241377071233,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.30100000000000005,
+          "pred_p90": 0.44375,
+          "person_rate_corr": 0.2608353877600376
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.3875,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.0545
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3239,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.2143
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.3796,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.1336
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.375,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.1115
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.3615,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1658
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3469,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.1374
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.363,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.1334
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.3875,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.04
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3438,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.1989
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4077,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.0771
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.3332,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.21
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3424,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.127
+          }
+        ]
+      },
+      "L1_sonnet": {
+        "accuracy": {
+          "value": 0.675,
+          "ci_low": 0.59375,
+          "ci_high": 0.771875
+        },
+        "balanced_accuracy": {
+          "value": 0.6707317073170731,
+          "ci_low": 0.6009800423802111,
+          "ci_high": 0.7521567816430478
+        },
+        "log_loss": {
+          "value": 0.6392398886598606,
+          "ci_low": 0.5156682492306052,
+          "ci_high": 0.7429851134753008
+        },
+        "brier": {
+          "value": 0.21924124999999997,
+          "ci_low": 0.17063695312500002,
+          "ci_high": 0.26255628124999997
+        },
+        "auc": {
+          "value": 0.7313164477798624,
+          "ci_low": 0.6490358518761192,
+          "ci_high": 0.8344158069178628
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9310344827586208,
+          "ci_low": 0.7696572580645161,
+          "ci_high": 1.102681700600801
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.10799999999999998,
+        "mean_pred": 0.39075,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.36512500000000003,
+          "slope_sign_agreement": 0.625,
+          "slope_correlation": 0.29916903691989133,
+          "n_products_curve_rises": 9,
+          "n_products_free_below_next_bin": 6,
+          "free_observed": 0.6875,
+          "free_predicted": 0.7374999999999999,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.3522222222222222
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.09205833390902349,
+          "pred_hard_sd": 0.21073180760588114,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.247375,
+          "pred_p90": 0.484375,
+          "person_rate_corr": 0.20850991347343495
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4133,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.1791
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3747,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.3456
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.3896,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.3852
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4023,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.3062
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.405,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.2758
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3714,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.3355
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.3811,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.3169
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4969,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.21
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3746,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.3311
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4531,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.322
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.3795,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.31
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3554,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.2588
+          }
+        ]
+      },
+      "L1_P2_haiku": {
+        "accuracy": {
+          "value": 0.590625,
+          "ci_low": 0.51546875,
+          "ci_high": 0.671953125
+        },
+        "balanced_accuracy": {
+          "value": 0.5882582864290182,
+          "ci_low": 0.5258478323623577,
+          "ci_high": 0.6655686936936938
+        },
+        "log_loss": {
+          "value": 0.6972087475862401,
+          "ci_low": 0.6022036269486649,
+          "ci_high": 0.7931059636172084
+        },
+        "brier": {
+          "value": 0.24567437500000003,
+          "ci_low": 0.20803554687500003,
+          "ci_high": 0.2796848125
+        },
+        "auc": {
+          "value": 0.6556441525953721,
+          "ci_low": 0.5770513647141519,
+          "ci_high": 0.7457581046813132
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.814655172413793,
+          "ci_low": 0.6691338582677165,
+          "ci_high": 0.9851777129120881
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.1283125,
+        "mean_pred": 0.43981250000000005,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.3895625,
+          "slope_sign_agreement": 0.675,
+          "slope_correlation": 0.2759331835039906,
+          "n_products_curve_rises": 19,
+          "n_products_free_below_next_bin": 11,
+          "free_observed": 0.6875,
+          "free_predicted": 0.5375,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.42895833333333333
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.08723670442356365,
+          "pred_hard_sd": 0.21257738529025638,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.3425,
+          "pred_p90": 0.5712500000000001,
+          "person_rate_corr": 0.14079357632729858
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4656,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.0227
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.393,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.2264
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4765,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.2574
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.449,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.1556
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4635,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1346
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.4152,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.2109
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4247,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.177
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5562,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": -0.01
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.4312,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.2583
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5181,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.1165
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.405,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.2143
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.4069,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.173
+          }
+        ]
+      },
+      "L1_P2_rev_haiku": {
+        "accuracy": {
+          "value": 0.60625,
+          "ci_low": 0.534296875,
+          "ci_high": 0.693828125
+        },
+        "balanced_accuracy": {
+          "value": 0.6030331457160725,
+          "ci_low": 0.5452218616911609,
+          "ci_high": 0.6728712474120083
+        },
+        "log_loss": {
+          "value": 0.7270615653094922,
+          "ci_low": 0.623120225590438,
+          "ci_high": 0.8166436181216649
+        },
+        "brier": {
+          "value": 0.25703125,
+          "ci_low": 0.215073046875,
+          "ci_high": 0.29542265625
+        },
+        "auc": {
+          "value": 0.6199968730456535,
+          "ci_low": 0.5384631483643111,
+          "ci_high": 0.7066118047503853
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.8362068965517241,
+          "ci_low": 0.7044843479930862,
+          "ci_high": 1.0054953231292518
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.14687500000000003,
+        "mean_pred": 0.418125,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.395625,
+          "slope_sign_agreement": 0.55,
+          "slope_correlation": 0.40367900966815295,
+          "n_products_curve_rises": 21,
+          "n_products_free_below_next_bin": 16,
+          "free_observed": 0.6875,
+          "free_predicted": 0.43437500000000007,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.41631944444444446
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.10341416794414074,
+          "pred_hard_sd": 0.22388245858744246,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.31000000000000005,
+          "pred_p90": 0.57,
+          "person_rate_corr": 0.28007828301902327
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4969,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.0273
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3547,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.1918
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.424,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.2148
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4333,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.1744
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4521,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1408
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3813,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.1283
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4172,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.1306
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5469,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.07
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3771,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.2278
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4938,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.1293
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4137,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.2214
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3701,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.0897
+          }
+        ]
+      },
+      "L1_rev_haiku": {
+        "accuracy": {
+          "value": 0.5625,
+          "ci_low": 0.490234375,
+          "ci_high": 0.653125
+        },
+        "balanced_accuracy": {
+          "value": 0.5550343964978111,
+          "ci_low": 0.4922892156862745,
+          "ci_high": 0.6179371003062863
+        },
+        "log_loss": {
+          "value": 0.7497581509592341,
+          "ci_low": 0.630749396910707,
+          "ci_high": 0.8543892760271815
+        },
+        "brier": {
+          "value": 0.267984375,
+          "ci_low": 0.21949375000000002,
+          "ci_high": 0.309494140625
+        },
+        "auc": {
+          "value": 0.6490775484677924,
+          "ci_low": 0.5526270165514352,
+          "ci_high": 0.7405346411610155
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.7758620689655172,
+          "ci_low": 0.6268996062992126,
+          "ci_high": 0.995155718537415
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.19031250000000002,
+        "mean_pred": 0.3296875,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.4115624999999999,
+          "slope_sign_agreement": 0.6,
+          "slope_correlation": 0.44059752813576736,
+          "n_products_curve_rises": 24,
+          "n_products_free_below_next_bin": 19,
+          "free_observed": 0.6875,
+          "free_predicted": 0.278125,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.33541666666666664
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.07985582711987899,
+          "pred_hard_sd": 0.14551971289864912,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.255,
+          "pred_p90": 0.4337500000000001,
+          "person_rate_corr": 0.43739231209196705
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.3625,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": -0.0227
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.2977,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.1799
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.3396,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.2318
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.3438,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.0949
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.3573,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1238
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.2984,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.161
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.3234,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.1345
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4406,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": -0.06
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3052,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.2322
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4073,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.1002
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.2912,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.1357
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.2993,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.1324
+          }
+        ]
+      },
+      "L1_sampled_haiku": {
+        "accuracy": {
+          "value": 0.621875,
+          "ci_low": 0.553125,
+          "ci_high": 0.6970312500000001
+        },
+        "balanced_accuracy": {
+          "value": 0.6187460913070669,
+          "ci_low": 0.5554621492217251,
+          "ci_high": 0.685414047768699
+        },
+        "log_loss": {
+          "value": 3.9727937046263877,
+          "ci_low": 2.9942465132734197,
+          "ci_high": 4.816455445575458
+        },
+        "brier": {
+          "value": 0.337109375,
+          "ci_low": 0.26830078125,
+          "ci_high": 0.400400390625
+        },
+        "auc": {
+          "value": 0.631019387116948,
+          "ci_low": 0.5614980468749999,
+          "ci_high": 0.7052222021552418
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.8577586206896551,
+          "ci_low": 0.729692741935484,
+          "ci_high": 1.0043028846153845
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.2984375,
+        "mean_pred": 0.3765625,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.3515625,
+          "slope_sign_agreement": 0.6,
+          "slope_correlation": 0.22126809498674513,
+          "n_products_curve_rises": 15,
+          "n_products_free_below_next_bin": 11,
+          "free_observed": 0.6875,
+          "free_predicted": 0.53125,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.359375
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.1417535127894822,
+          "pred_hard_sd": 0.18182191981803458,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.215625,
+          "pred_p90": 0.5718750000000001,
+          "person_rate_corr": 0.2644155400351422
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4062,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.0227
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3047,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.3915
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4427,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.4356
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.3646,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.3269
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4115,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.2885
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3594,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.25
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.3802,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.2386
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4531,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.05
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3438,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.5278
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5052,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.2212
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.3062,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.1786
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3299,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.337
+          }
+        ]
+      },
+      "L1_sampled_meanprob_haiku": {
+        "accuracy": {
+          "value": 0.584375,
+          "ci_low": 0.5124218749999999,
+          "ci_high": 0.668984375
+        },
+        "balanced_accuracy": {
+          "value": 0.5785647279549719,
+          "ci_low": 0.5194615919533683,
+          "ci_high": 0.6406358699806107
+        },
+        "log_loss": {
+          "value": 0.711748621045387,
+          "ci_low": 0.5976404072217287,
+          "ci_high": 0.8131905301094162
+        },
+        "brier": {
+          "value": 0.2507606640625,
+          "ci_low": 0.20687960937499997,
+          "ci_high": 0.2886836396484375
+        },
+        "auc": {
+          "value": 0.659631019387117,
+          "ci_low": 0.5745871453329284,
+          "ci_high": 0.7601916650912394
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.8060344827586207,
+          "ci_low": 0.6692598747902414,
+          "ci_high": 0.9795673076923078
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.156421875,
+        "mean_pred": 0.367015625,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.389171875,
+          "slope_sign_agreement": 0.6,
+          "slope_correlation": 0.5138364808147745,
+          "n_products_curve_rises": 24,
+          "n_products_free_below_next_bin": 15,
+          "free_observed": 0.6875,
+          "free_predicted": 0.45078124999999997,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.35770833333333335
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.07015559796321073,
+          "pred_hard_sd": 0.16018081887929686,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.28718750000000004,
+          "pred_p90": 0.47296875,
+          "person_rate_corr": 0.11619985611771244
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.386,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": -0.0005
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3329,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.2465
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.3935,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.2044
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.3651,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.1311
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.3768,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1611
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3611,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.1715
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.3584,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.153
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4203,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": -0.03
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3664,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.2604
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4305,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.1067
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.3268,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.1846
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.347,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.1583
+          }
+        ]
+      },
+      "L1_single_haiku": {
+        "accuracy": {
+          "value": 0.675,
+          "ci_low": 0.6,
+          "ci_high": 0.75625
+        },
+        "balanced_accuracy": {
+          "value": 0.6735459662288931,
+          "ci_low": 0.6004525017983902,
+          "ci_high": 0.7495731127831388
+        },
+        "log_loss": {
+          "value": 0.6951331894926959,
+          "ci_low": 0.5663517333062619,
+          "ci_high": 0.8167355415157239
+        },
+        "brier": {
+          "value": 0.23404749999999996,
+          "ci_low": 0.18688821875000003,
+          "ci_high": 0.279674765625
+        },
+        "auc": {
+          "value": 0.7176360225140713,
+          "ci_low": 0.6456293611221176,
+          "ci_high": 0.7975687483248459
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9310344827586208,
+          "ci_low": 0.7951611426478667,
+          "ci_high": 1.0893262987012986
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.15462499999999998,
+        "mean_pred": 0.40712500000000007,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.35562499999999997,
+          "slope_sign_agreement": 0.675,
+          "slope_correlation": 0.3500076734741129,
+          "n_products_curve_rises": 7,
+          "n_products_free_below_next_bin": 5,
+          "free_observed": 0.6875,
+          "free_predicted": 0.8587499999999999,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.3569444444444445
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.09195885450054624,
+          "pred_hard_sd": 0.1647366319151173,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.2685,
+          "pred_p90": 0.525,
+          "person_rate_corr": 0.39406655558397224
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4446,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.3255
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.398,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.4958
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.3819,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.3702
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4156,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.3858
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4331,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.4315
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3812,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.3699
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4083,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.3854
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4688,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.34
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3842,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.4797
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4388,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.4482
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4145,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.3657
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3819,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.3621
+          }
+        ]
+      },
+      "L2_haiku": {
+        "accuracy": {
+          "value": 0.6,
+          "ci_low": 0.5217968749999999,
+          "ci_high": 0.6907031250000001
+        },
+        "balanced_accuracy": {
+          "value": 0.5947467166979362,
+          "ci_low": 0.5278762206619552,
+          "ci_high": 0.664516887897912
+        },
+        "log_loss": {
+          "value": 0.7149898025087313,
+          "ci_low": 0.593394695859866,
+          "ci_high": 0.8260668121612147
+        },
+        "brier": {
+          "value": 0.255433125,
+          "ci_low": 0.205951703125,
+          "ci_high": 0.29801796875
+        },
+        "auc": {
+          "value": 0.6668230143839899,
+          "ci_low": 0.5726494866959984,
+          "ci_high": 0.761326461766678
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.8275862068965517,
+          "ci_low": 0.674791908633372,
+          "ci_high": 1.01953125
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.16406250000000003,
+        "mean_pred": 0.3590625,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.3890625,
+          "slope_sign_agreement": 0.6,
+          "slope_correlation": 0.4372834426048228,
+          "n_products_curve_rises": 21,
+          "n_products_free_below_next_bin": 14,
+          "free_observed": 0.6875,
+          "free_predicted": 0.415625,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.3527777777777778
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.08206411465722203,
+          "pred_hard_sd": 0.18968030583340126,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.2735,
+          "pred_p90": 0.4800000000000001,
+          "person_rate_corr": 0.11090630501082659
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.3754,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": -0.0155
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.3137,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.2377
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4031,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.2318
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.351,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.1231
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.3827,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.1392
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.3473,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.1921
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.3589,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.1735
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4094,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": -0.07
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.3427,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.2378
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4417,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.1077
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.315,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.1857
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.3285,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.152
+          }
+        ]
+      },
+      "B2s_product_price_slopes": {
+        "accuracy": {
+          "value": 0.6875,
+          "ci_low": 0.6123437500000001,
+          "ci_high": 0.7564062500000001
+        },
+        "balanced_accuracy": {
+          "value": 0.6860537836147592,
+          "ci_low": 0.6039641171181297,
+          "ci_high": 0.7562783491561181
+        },
+        "log_loss": {
+          "value": 0.6383215109142168,
+          "ci_low": 0.5355778762709005,
+          "ci_high": 0.729730319078461
+        },
+        "brier": {
+          "value": 0.2166268803544253,
+          "ci_low": 0.17397081673692263,
+          "ci_high": 0.25701013590878047
+        },
+        "auc": {
+          "value": 0.7178705440900562,
+          "ci_low": 0.6062441431411275,
+          "ci_high": 0.8218996235440119
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9482758620689655,
+          "ci_low": 0.8293902215711407,
+          "ci_high": 1.0804124344692005
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.09693997135069725,
+        "mean_pred": 0.4588994437662704,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.36658364528997733,
+          "slope_sign_agreement": 0.625,
+          "slope_correlation": 0.2819293425862583,
+          "n_products_curve_rises": 0,
+          "n_products_free_below_next_bin": 0,
+          "free_observed": 0.6875,
+          "free_predicted": 0.8175190287698795,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.4190528232103138
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.07171489274656834,
+          "pred_hard_sd": 0.1433848336691011,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.35126940873046403,
+          "pred_p90": 0.5361994549389391,
+          "person_rate_corr": 0.19767311612689278
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.4667,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.4585
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.4614,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.5386
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4478,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.497
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4354,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.4561
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4666,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.5277
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.4708,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.5055
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4678,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.5229
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4128,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.428
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.4565,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.4918
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4741,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.5069
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4539,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.5231
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.4516,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.4864
+          }
+        ]
+      },
+      "S1_knn": {
+        "accuracy": {
+          "value": 0.69375,
+          "ci_low": 0.6,
+          "ci_high": 0.79390625
+        },
+        "balanced_accuracy": {
+          "value": 0.6927767354596623,
+          "ci_low": 0.5999864389908373,
+          "ci_high": 0.786276744596489
+        },
+        "log_loss": {
+          "value": 0.6915609387897461,
+          "ci_low": 0.5395959618795703,
+          "ci_high": 0.8704805083599347
+        },
+        "brier": {
+          "value": 0.21571550712873638,
+          "ci_low": 0.17225189364740562,
+          "ci_high": 0.26256371483072266
+        },
+        "auc": {
+          "value": 0.7287367104440275,
+          "ci_low": 0.6274774522712311,
+          "ci_high": 0.8306614387898686
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9568965517241379,
+          "ci_low": 0.829010723296888,
+          "ci_high": 1.086607142857143
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.06783391108561336,
+        "mean_pred": 0.4757639630959492,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.3606720400158244,
+          "slope_sign_agreement": 0.625,
+          "slope_correlation": 0.2837388644680842,
+          "n_products_curve_rises": 4,
+          "n_products_free_below_next_bin": 3,
+          "free_observed": 0.6875,
+          "free_predicted": 0.8198804856677939,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.43752879392129973
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.09864631256327107,
+          "pred_hard_sd": 0.18706088932695009,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.3554216446575704,
+          "pred_p90": 0.6114933625733047,
+          "person_rate_corr": 0.24881351945434232
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.5284,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.4739
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.4465,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.5249
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4622,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.5304
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4547,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.464
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4698,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.5384
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.496,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.5271
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4939,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.5521
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4701,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.428
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.4413,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.4642
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5111,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.5111
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4553,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.5292
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.4636,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.4994
+          }
+        ]
+      },
+      "S2_gbm": {
+        "accuracy": {
+          "value": 0.6625,
+          "ci_low": 0.575,
+          "ci_high": 0.74375
+        },
+        "balanced_accuracy": {
+          "value": 0.6626016260162602,
+          "ci_low": 0.5854835645680279,
+          "ci_high": 0.743609287054409
+        },
+        "log_loss": {
+          "value": 0.6813642566909556,
+          "ci_low": 0.5530559469346268,
+          "ci_high": 0.8138046136484384
+        },
+        "brier": {
+          "value": 0.23077086725670695,
+          "ci_low": 0.18183472993468858,
+          "ci_high": 0.2842982429897776
+        },
+        "auc": {
+          "value": 0.6998905565978737,
+          "ci_low": 0.5917563904652503,
+          "ci_high": 0.7992438882890583
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9137931034482759,
+          "ci_low": 0.767361505010399,
+          "ci_high": 1.063744483671668
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.11018864746378018,
+        "mean_pred": 0.47004937223193266,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.3544208816270908,
+          "slope_sign_agreement": 0.575,
+          "slope_correlation": 0.32386691498999937,
+          "n_products_curve_rises": 12,
+          "n_products_free_below_next_bin": 8,
+          "free_observed": 0.6875,
+          "free_predicted": 0.7976163665397566,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.43365303953106343
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.13136160476960212,
+          "pred_hard_sd": 0.2258026618648752,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.3320817487063083,
+          "pred_p90": 0.6812001413327757,
+          "person_rate_corr": 0.018595519607393782
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.5501,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.5344
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.4182,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.6035
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4591,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.5707
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.5045,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.5574
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4385,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.6237
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.4678,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.5559
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4776,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.5965
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4716,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.5419
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.4545,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.5366
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4871,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.6015
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4414,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.5379
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.4746,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.5624
+          }
+        ]
+      },
+      "S3_bayes": {
+        "accuracy": {
+          "value": 0.66875,
+          "ci_low": 0.5875,
+          "ci_high": 0.74375
+        },
+        "balanced_accuracy": {
+          "value": 0.6680737961225767,
+          "ci_low": 0.5865711439287388,
+          "ci_high": 0.746582235731172
+        },
+        "log_loss": {
+          "value": 0.6308311961608369,
+          "ci_low": 0.542187546019818,
+          "ci_high": 0.7266564206884892
+        },
+        "brier": {
+          "value": 0.2165128659822686,
+          "ci_low": 0.17971541923376327,
+          "ci_high": 0.25739544146111315
+        },
+        "auc": {
+          "value": 0.7157598499061913,
+          "ci_low": 0.6045451993805653,
+          "ci_high": 0.812848065297725
+        },
+        "retest_ceiling": {
+          "value": 0.725,
+          "ci_low": 0.6309375,
+          "ci_high": 0.80625
+        },
+        "normalized_accuracy": {
+          "value": 0.9224137931034483,
+          "ci_low": 0.7872901788439236,
+          "ci_high": 1.0667156862745097
+        },
+        "n_rows": 160,
+        "n_persons": 20,
+        "ece": 0.06497647780114799,
+        "mean_pred": 0.4795019834357648,
+        "mean_obs": 0.4875,
+        "demand": {
+          "demand_mae": 0.365674902309383,
+          "slope_sign_agreement": 0.6,
+          "slope_correlation": 0.24129739071187278,
+          "n_products_curve_rises": 11,
+          "n_products_free_below_next_bin": 4,
+          "free_observed": 0.6875,
+          "free_predicted": 0.7924604507616846,
+          "paid_observed": 0.4652777777777778,
+          "paid_predicted": 0.4447288203995515
+        },
+        "spread": {
+          "obs_sd": 0.22543816984054102,
+          "pred_sd": 0.10460773961460706,
+          "pred_hard_sd": 0.23253112411935425,
+          "obs_p10": 0.25,
+          "obs_p90": 0.7625000000000002,
+          "pred_p10": 0.34585378791450405,
+          "pred_p90": 0.631611431279633,
+          "person_rate_corr": 0.16241914608142355
+        },
+        "segments": [
+          {
+            "dimension": "income",
+            "level": "high (>$75k)",
+            "n_persons": 6,
+            "obs_rate": 0.5417,
+            "pred_rate": 0.5408,
+            "obs_sensitivity": 0.2727,
+            "pred_sensitivity": 0.4266
+          },
+          {
+            "dimension": "income",
+            "level": "low (<$50k)",
+            "n_persons": 8,
+            "obs_rate": 0.5156,
+            "pred_rate": 0.4403,
+            "obs_sensitivity": 0.6264,
+            "pred_sensitivity": 0.4885
+          },
+          {
+            "dimension": "income",
+            "level": "mid ($50-75k)",
+            "n_persons": 6,
+            "obs_rate": 0.3958,
+            "pred_rate": 0.4705,
+            "obs_sensitivity": 0.3939,
+            "pred_sensitivity": 0.4262
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "high",
+            "n_persons": 6,
+            "obs_rate": 0.4583,
+            "pred_rate": 0.4917,
+            "obs_sensitivity": 0.5128,
+            "pred_sensitivity": 0.412
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "low",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4732,
+            "obs_sensitivity": 0.4692,
+            "pred_sensitivity": 0.532
+          },
+          {
+            "dimension": "spendthrift",
+            "level": "mid",
+            "n_persons": 8,
+            "obs_rate": 0.4531,
+            "pred_rate": 0.4751,
+            "obs_sensitivity": 0.3407,
+            "pred_sensitivity": 0.4229
+          },
+          {
+            "dimension": "green",
+            "level": "high",
+            "n_persons": 12,
+            "obs_rate": 0.5521,
+            "pred_rate": 0.4803,
+            "obs_sensitivity": 0.5866,
+            "pred_sensitivity": 0.4591
+          },
+          {
+            "dimension": "green",
+            "level": "low",
+            "n_persons": 2,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.4897,
+            "obs_sensitivity": 0.2,
+            "pred_sensitivity": 0.4538
+          },
+          {
+            "dimension": "green",
+            "level": "mid",
+            "n_persons": 6,
+            "obs_rate": 0.3333,
+            "pred_rate": 0.4745,
+            "obs_sensitivity": 0.2444,
+            "pred_sensitivity": 0.4312
+          },
+          {
+            "dimension": "age_band",
+            "level": "30-49",
+            "n_persons": 6,
+            "obs_rate": 0.5625,
+            "pred_rate": 0.5093,
+            "obs_sensitivity": 0.4279,
+            "pred_sensitivity": 0.4771
+          },
+          {
+            "dimension": "age_band",
+            "level": "50-64",
+            "n_persons": 5,
+            "obs_rate": 0.5,
+            "pred_rate": 0.4513,
+            "obs_sensitivity": 0.8571,
+            "pred_sensitivity": 0.4863
+          },
+          {
+            "dimension": "age_band",
+            "level": "65+",
+            "n_persons": 9,
+            "obs_rate": 0.4306,
+            "pred_rate": 0.4753,
+            "obs_sensitivity": 0.2304,
+            "pred_sensitivity": 0.4091
+          }
+        ]
+      }
+    }
+  },
+  "paired": [
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "B2s_product_price_slopes",
+      "metric": "log_loss",
+      "diff": 0.11865497645045098,
+      "ci_low": 0.04877361555261632,
+      "ci_high": 0.1648899813969035,
+      "p_value": 0.0
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "B2s_product_price_slopes",
+      "metric": "accuracy",
+      "diff": -0.10312500000000002,
+      "ci_low": -0.155640625,
+      "ci_high": -0.03431250000000003,
+      "p_value": 0.0
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "S3_bayes",
+      "metric": "log_loss",
+      "diff": 0.11115407855024806,
+      "ci_low": 0.04155578829748041,
+      "ci_high": 0.16033548542151244,
+      "p_value": 0.0
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "S3_bayes",
+      "metric": "accuracy",
+      "diff": -0.09437499999999999,
+      "ci_low": -0.14878124999999995,
+      "ci_high": -0.028671875000000034,
+      "p_value": 0.0
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "L1_single_haiku",
+      "metric": "log_loss",
+      "diff": 0.008668029888391993,
+      "ci_low": -0.04402553743983628,
+      "ci_high": 0.06738448143014869,
+      "p_value": 0.89
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "L1_single_haiku",
+      "metric": "accuracy",
+      "diff": -0.0625,
+      "ci_low": -0.10879687500000002,
+      "ci_high": -0.012468750000000058,
+      "p_value": 0.02
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "L2_haiku",
+      "metric": "log_loss",
+      "diff": -0.02496356922840326,
+      "ci_low": -0.051297554809167006,
+      "ci_high": 0.002205468989130799,
+      "p_value": 0.06
+    },
+    {
+      "regime": "A",
+      "a": "L1_haiku",
+      "b": "L2_haiku",
+      "metric": "accuracy",
+      "diff": 0.034375000000000044,
+      "ci_low": 0.008687499999999928,
+      "ci_high": 0.06190625000000002,
+      "p_value": 0.02
+    },
+    {
+      "regime": "A",
+      "a": "L1_sonnet",
+      "b": "L1_haiku",
+      "metric": "log_loss",
+      "diff": -0.06796709373804044,
+      "ci_low": -0.11272251359214959,
+      "ci_high": -0.022796535238176513,
+      "p_value": 0.0
+    },
+    {
+      "regime": "A",
+      "a": "L1_sonnet",
+      "b": "L1_haiku",
+      "metric": "accuracy",
+      "diff": 0.07187500000000002,
+      "ci_low": 0.02239062499999997,
+      "ci_high": 0.11576562500000001,
+      "p_value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+regime,model,segment buy-rate corr,segment sensitivity corr
+A · new person,B0 coin flip,,
+A · new person,B1 population buy rate,-0.08,0.55
+A · new person,B2 average shopper,0.08,0.14
+A · new person,H5 calibrated blend (S2 + L1),0.84,0.91
+A · new person,H3 stacking (S2 + L1),0.84,0.89
+A · new person,H4 S3 with LLM prior,0.87,0.7
+A · new person,H2 S2 + product embeddings/attributes,0.87,0.92
+A · new person,H1 S2 + LLM traits,0.86,0.9
+A · new person,B2s average shopper (product slopes),-0.03,0.17
+A · new person,S1 look-alikes (kNN),0.86,0.39
+A · new person,S2 gradient boosting,0.84,0.89
+A · new person,S3 hierarchical Bayes,0.86,0.67
+A · new person,"L1 LLM twin (Haiku 5.5, full persona)",0.41,0.67
+A · new person,"L2 LLM twin, demographics only",0.41,0.29
+A · new person,Released GPT-4.1-mini twin (main release),0.47,0.2
+A · new person,Released GPT-4.1 twin (JSON persona),0.41,0.39
+C · new person + new product,B0 coin flip,,
+C · new person + new product,B1 population buy rate,0.37,-0.15
+C · new person + new product,B2 average shopper,0.03,-0.47
+C · new person + new product,H5 calibrated blend (S2 + L1),0.88,0.63
+C · new person + new product,H3 stacking (S2 + L1),0.86,0.72
+C · new person + new product,H4 S3 with LLM prior,0.89,0.58
+C · new person + new product,H2 S2 + product embeddings/attributes,0.88,0.38
+C · new person + new product,H1 S2 + LLM traits,0.84,0.61
+C · new person + new product,B2s average shopper (product slopes),0.03,-0.47
+C · new person + new product,S1 look-alikes (kNN),0.94,-0.38
+C · new person + new product,S2 gradient boosting,0.83,0.63
+C · new person + new product,S3 hierarchical Bayes,0.89,0.57
+C · new person + new product,"L1 LLM twin (Haiku 5.5, full persona)",0.22,0.28
+C · new person + new product,"L2 LLM twin, demographics only",0.38,0.44
+C · new person + new product,Released GPT-4.1-mini twin (main release),0.23,0.44
+C · new person + new product,Released GPT-4.1 twin (JSON persona),0.06,0.14

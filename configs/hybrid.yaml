@@ -1,0 +1,21 @@
+# Milestone 5: hybrid twins (LLM + statistics), same 300 persons as Milestone 4
+experiment: m5_hybrid
+data_config: configs/data.yaml
+llm_config: configs/llm.yaml
+stat_config: configs/stat.yaml
+stat_predictions: results/m3_stat/predictions.parquet
+llm_predictions: results/m4_llm/predictions.parquet
+llm_answers: results/m4_llm/llm_answers_all.parquet
+llm_variant: L1_single        # main LLM twin from Milestone 4 (one product per call)
+llm_model: haiku
+seed: 20251127
+n_person_folds: 5
+warm_ks: [5, 10, 20]
+n_boot: 1000
+h1:
+  s3: false                   # S3 + LLM traits needs 10 new S3 fits (~3-4 h); switch on after the S2 result
+h2:
+  n_components: 8             # PCA components of the product-description embedding
+h6:
+  n_persons: 8
+  per_person: 3

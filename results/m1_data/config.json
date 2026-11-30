@@ -1,0 +1,9 @@
+{
+  "raw_dir": "/Users/sourav/source/repos/hybrid-twin/data/raw/Twin-2K-500",
+  "processed_dir": "/Users/sourav/source/repos/hybrid-twin/data/processed",
+  "results_dir": "/Users/sourav/source/repos/hybrid-twin/results/m1_data",
+  "seed": "20251127",
+  "n_person_folds": "5",
+  "n_product_folds": "5",
+  "smoke_n_persons": "20"
+}

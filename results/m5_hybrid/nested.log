@@ -1,0 +1,27 @@
+outer 0 inner 1 done (42s)
+outer 0 inner 2 done (77s)
+outer 0 inner 3 done (118s)
+outer 0 inner 4 done (167s)
+outer 1 inner 0 done (167s)
+outer 1 inner 2 done (210s)
+outer 1 inner 3 done (252s)
+outer 1 inner 4 done (294s)
+outer 2 inner 0 done (294s)
+outer 2 inner 1 done (294s)
+outer 2 inner 3 done (335s)
+outer 2 inner 4 done (380s)
+outer 3 inner 0 done (380s)
+outer 3 inner 1 done (380s)
+outer 3 inner 2 done (380s)
+outer 3 inner 4 done (423s)
+outer 4 inner 0 done (423s)
+outer 4 inner 1 done (424s)
+outer 4 inner 2 done (424s)
+outer 4 inner 3 done (424s)
+outer_fold     0     1     2     3     4
+regime                                  
+A           9600  9600  9600  9600  9600
+B_k10       7200  7200  7200  7200  7200
+B_k20       4800  4800  4800  4800  4800
+B_k5        8400  8400  8400  8400  8400
+C           1920  1920  1920  1920  1920
